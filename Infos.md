@@ -12,7 +12,7 @@ The user table contains all information about the currently logged in user.
 
 It also allows the user to update the language in which they wish to receive emails.
 
-> The contact language is not linked with the website language. They can be similar or different, as you wish.
+> The contact language is not linked with the website language. They can be similar or different, depending on your needs.
 
 If you wish to modify your name or any other information, please get in touch at support@naito.one.
 
@@ -20,7 +20,7 @@ If you wish to modify your name or any other information, please get in touch at
 
 This link will open a new mail in your email client to support@naito.one.
 
-Don't hesitate to get in touch if you have any questions or comments about the web app.
+Don't hesitate to get in touch if you have any questions or comments about the web app !
 
 ## Logout
 
