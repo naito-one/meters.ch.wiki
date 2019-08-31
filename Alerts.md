@@ -28,6 +28,8 @@ Clicking on the *New alert* button will open a popup. The popup's options are de
 
 [![Screenshot of the Objectives popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)
 
+The popup can be closed by clicking on Cancel, clicking on the darkened background, or pressing the ESC key.
+
 ### Temperature sensor
 
 Clicking on the *Search for a resource* text field will open a drop-down. By typing in the field, you can search for a specific resource.
