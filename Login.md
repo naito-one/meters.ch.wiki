@@ -6,7 +6,7 @@ The [Login](./Login) page allows clients to connect to the web app.
 
 By using the *Stay logged in* checkbox, your browser will remember your last token.
 
-As long as that token is still valid, the next time you visit the web app, you won't need to login again.
+As long as that token is still valid, the next time you visit the web app, you won't need to login.
 
 > Note that you can only be connected to the web app on once device at a time.
 > 
@@ -14,8 +14,8 @@ As long as that token is still valid, the next time you visit the web app, you w
 
 ## Forgotten password
 
-If you forgot your password, the login page allows you to visit the [Reset](./Reset) page by clicking on the *Forgotten password* link.
+If you forgot your password, the [Login](./Login) page allows you to visit the [Reset](./Reset) page by clicking on the *Forgotten password* link.
 
 ## Login
 
-Once you clicked on the login button, if your credentials are valid, you will be redirected to the [Index](./Index) page
+Once you clicked on the *Login* button, if your credentials are valid, you will be redirected to the [Index](./Index) page
