@@ -2,7 +2,7 @@
 
 This documentation exists to help you understand the features of the Meters web app.
 
-It is available in both [English](../Home) and [French](../Home-fr).
+It is available in both [English](./Home) and [French](./Home-fr).
 
 If you have any questions, don't hesitate to contact us at support@naito.one.
 
@@ -14,4 +14,4 @@ If you manually change the value, it will be remembered on the current browser.
 
 ## Where to start
 
-Now that you read the introduction, you should start with the [Login](../Login) page.
+Now that you read the introduction, you should start with the [Login](./Login) page.
