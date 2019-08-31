@@ -1,4 +1,4 @@
-The [Login](https://github.com/winktim/meters.ch/wiki/Login) page allows clients to connect to the web app.
+The [Login](./Login) page allows clients to connect to the web app.
 
 [![Screenshot of the Login page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)
 
@@ -14,8 +14,8 @@ As long as that token is still valid, the next time you visit the web app, you w
 
 ## Forgotten password
 
-If you forgot your password, the login page allows you to visit the [Reset](https://github.com/winktim/meters.ch/wiki/Reset) page by clicking on the *Forgotten password* link.
+If you forgot your password, the login page allows you to visit the [Reset](./Reset) page by clicking on the *Forgotten password* link.
 
 ## Login
 
-Once you clicked on the login button, if your credentials are valid, you will be redirected to the [Index](https://github.com/winktim/meters.ch/wiki/Index) page
+Once you clicked on the login button, if your credentials are valid, you will be redirected to the [Index](./Index) page
