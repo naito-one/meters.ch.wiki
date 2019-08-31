@@ -70,6 +70,6 @@ If you choose a given amount of hours, then the temperature has to be outside th
 
 Once you received an alert, the Meters platform will not give you any other alerts as long as the temperature has not gone back to normal.
 
-Only if the temperature goes back to normal, then goes outside the given range will you receive a new alert.
+Only if the temperature goes back to normal, then goes outside the given range again will you receive a new alert.
 
 > If you receive an alert, you should check the sensor's readings, as the temperature might have gotten even higher after the alert was triggered.
