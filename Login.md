@@ -19,9 +19,3 @@ If you forgot your password, the login page allows you to visit the [Reset](http
 ## Login
 
 Once you clicked on the login button, if your credentials are valid, you will be redirected to the [Index](https://github.com/winktim/meters.ch/wiki/Index) page
-
-## Language selection
-
-As with every page of the app, you can configure the display language with the drop-down at the top right of the screen. The default value is based on your browser's language.
-
-If you manually change the value, it will be remembered on the current browser.
