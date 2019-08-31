@@ -1,6 +1,6 @@
 The [Fresh](https://github.com/winktim/meters.ch/wiki/Fresh) page is the page a reset email redirects to.
 
-[![Fresh page screenshot](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)
+[![Screenshot of the Fresh page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)
 
 > This page cannot be accessed manually.
 
