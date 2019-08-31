@@ -1,8 +1,8 @@
-The [Index](https://github.com/winktim/meters.ch/wiki/Index) page allows clients to view and edit their Dashboard and navigate to the rest of the web app.
+The [Index](./Index) page allows clients to view and edit their Dashboard and navigate to the rest of the web app.
 
 [![Screenshot of the Index page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index.png)
 
-> On a new account, your dashboard will be empty. See the [Explore](https://github.com/winktim/meters.ch/wiki/Explore) page to learn how to add charts to your dashboard.
+> On a new account, your dashboard will be empty. See the [Explore](./Explore) page to learn how to add charts to your dashboard.
 
 ## Menu
 [![Screenshot of the Menu](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index-menu.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index-menu.png)
@@ -10,14 +10,14 @@ The [Index](https://github.com/winktim/meters.ch/wiki/Index) page allows clients
 By clicking on the sandwich icon next to your greeting, the menu will appear.
 
 To learn more about each page you can access, click on the following links:
-- [Information](https://github.com/winktim/meters.ch/wiki/Infos)
-- [Explore the data](https://github.com/winktim/meters.ch/wiki/Explore)
-- [Objectives](https://github.com/winktim/meters.ch/wiki/Objectives)
-- [Alerts](https://github.com/winktim/meters.ch/wiki/Alerts)
+- [Information](./Infos)
+- [Explore the data](./Explore)
+- [Objectives](./Objectives)
+- [Alerts](./Alerts)
 
 ## Open chart
 
-On every element of your dashboard, the *Open chart* button will take you to the [Explore](https://github.com/winktim/meters.ch/wiki/Explore) page with the configured chart.
+On every element of your dashboard, the *Open chart* button will take you to the [Explore](./Explore) page with the configured chart.
 
 This is useful for example to quickly see the same chart on another period, or download the chart's data.
 
