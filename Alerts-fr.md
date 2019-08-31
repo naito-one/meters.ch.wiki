@@ -16,7 +16,7 @@ Pour supprimer une alerte de manière définitive, cliquez sur l'icône de poube
 
 Il vous sera demandé de confirmer l'action en cliquant à nouveau sur la poubelle, devenue rouge.
 
-[![Capture de la confirmation de suppression](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alert-delete.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alert-delete.png)
+[![Capture de la confirmation de suppression](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-delete.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-delete.png)
 
 Cliquez n'importe où d'autre dans la page annulera la suppression, et l'icône de poubelle redeviendra normale.
 
@@ -26,7 +26,7 @@ Cliquer sur le bouton *Nouvelle alerte* ouvrira une popup. Ses options sont déc
 
 ## Options de la popup
 
-[![Capture de la popup d'Objectif](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)
+[![Capture de la popup d'Objectif](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)
 
 Cette popup peut être fermée en cliquant sur *Annuler*, en cliquant sur l'arrière-plan noirci, ou en pressant la touche *ESC*.
 
