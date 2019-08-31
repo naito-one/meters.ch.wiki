@@ -15,3 +15,5 @@ If you manually change the value, it will be remembered on the current browser.
 ## Where to start
 
 Now that you read the introduction, you should start with the [Login](./Login) page.
+
+You can then follow the order of the sidebar, on the right.
