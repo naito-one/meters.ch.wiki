@@ -10,7 +10,7 @@ Pour éditer un objectif, vous pouvez cliquer n'importe où entre son nom et l'i
 
 Une popup d'*édition* apparaîtra. Ses options sont décrites ci-dessous, car elle est similaire à la popup de *création*
 
-## Supprimer un objectif
+## Supprimer l'objectif
 
 Pour supprimer un objectif de manière définitive, cliquez sur l'icône de poubelle à sa droite.
 
