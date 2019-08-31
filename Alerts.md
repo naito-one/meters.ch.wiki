@@ -28,7 +28,7 @@ Clicking on the *New alert* button will open a popup. The popup's options are de
 
 [![Screenshot of the Objectives popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup.png)
 
-The popup can be closed by clicking on Cancel, clicking on the darkened background, or pressing the ESC key.
+The popup can be closed by clicking on *Cancel*, clicking on the darkened background, or pressing the *ESC* key.
 
 ### Temperature sensor
 
@@ -38,7 +38,7 @@ Clicking on the *Search for a resource* text field will open a drop-down. By typ
 
 To select a resource, click on it. The content of the text field will be replaced by the name of the resource.
 
-As you start typing in the text field, a backspace icon will appear on the right of the field. Click it to empty the text field.
+Once you typed something, a backspace icon will appear at the right of the text field. If you click that icon, the text field will be emptied.
 
 
 [![Screenshot of the search control](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup-search.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/alerts-popup-search.png)
