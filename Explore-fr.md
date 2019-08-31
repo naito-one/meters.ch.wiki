@@ -61,9 +61,7 @@ En écrivant dans la champ texte, vous recherchez des ressources.
 > 
 > Ou alors le type d'une ressource, "Eau", afin de voir toutes les ressources de ce type.
 
-Lorsque vous avez tapé quelque chose, une icône de retour en arrière apparaît à droite du champ texte.
-
-Si vous cliquez sur cette icône, le champ texte sera vidé.
+Lorsque vous avez tapé quelque chose, une icône de retour en arrière apparaît à droite du champ texte. Si vous cliquez sur cette icône, le champ texte sera vidé.
 
 > Veuillez noter que sur mobile, cliquer sur le champ texte ouvrira votre clavier.
 > 
