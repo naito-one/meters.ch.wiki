@@ -7,7 +7,7 @@ The [Index](./Index) page allows clients to view and edit their Dashboard and na
 ## Menu
 [![Screenshot of the Menu](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index-menu.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/index-menu.png)
 
-By clicking on the sandwich icon next to your greeting, the menu will appear.
+By clicking on the sandwich icon next to your greeting, the menu appears.
 
 To learn more about each page you can access, click on the following links:
 - [Information](./Infos)
@@ -19,7 +19,7 @@ To learn more about each page you can access, click on the following links:
 
 On every element of your dashboard, the *Open chart* button will take you to the [Explore](./Explore) page with the configured chart.
 
-This is useful for example to quickly see the same chart on another period, or download the chart's data.
+This is useful for example to quickly see the same chart on another period, or download its data.
 
 ## Edit the dashboard
 
