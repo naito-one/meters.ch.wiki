@@ -28,6 +28,8 @@ Clicking on the *New objective* button will open a popup. The popup's options ar
 
 [![Screenshot of the Objectives popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)
 
+The popup can be closed by clicking on Cancel, clicking on the darkened background, or pressing the ESC key.
+
 ### Resource
 
 Clicking on the *Search for a resource* text field will open a drop-down. By typing in the field, you can search for a specific resource.
