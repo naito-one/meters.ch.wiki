@@ -12,13 +12,13 @@ On mobile, you can touch and hold to reveal the same tooltip.
 
 On mobile, the tooltip will disapear as soon as you stop holding down the touch.
 
-If you do a quick tap however, the tooltip will stay visible until you tap somewhere else.
+If you do a quick tap however, the tooltip will stay visible until you tap somewhere else in the page.
 
 [![Screenshot of the chart's tooltip](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-tooltip.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-tooltip.png)
 
 ## Download
 
-By clicking on the blue down arrow icon on the right, you can open the *Download* popup.
+By clicking on the blue down arrow icon on the right of the screen, you can open the *Download* popup.
 
 [![Screenshot of the Download popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-download.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-download.png)
 
@@ -31,11 +31,11 @@ The popup can be closed by clicking on *Cancel*, clicking on the darkened backgr
 
 ## Bookmark
 
-By clicking on the blue bookmark icon no the right, you can open the *Bookmark* popup.
+By clicking on the blue bookmark icon on the right of the screen, you can open the *Bookmark* popup.
 
 [![Screenshot of the Bookmark popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)
 
-Adding a bookmark will add the currently configured chart to the Dashboard, visible on the [Index](./Index).
+Adding a bookmark will add the currently configured chart to the dashboard, visible on the [Index](./Index) page.
 
 You can give the chart a custom name if you want. The default name includes the description of the first resource and the period chosen.
 
@@ -51,15 +51,15 @@ The popup can be closed by clicking on *Cancel*, clicking on the darkened backgr
 
 By selecting the text field preceded by a search icon, a multi-select drop-up will appear.
 
-[![Screenshot of the Bookmark popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-select.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-select.png)
+[![Screenshot of the multi-select drop-up](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-select.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-select.png)
 
 ### Search
 
 By typing in the text field, you can search for resources.
 
-> For example, you can type the name of one of your sites "Atelier" to see all resources of that site
+> For example, you can type the name of one of your sites, "Atelier", to see all resources of that site.
 > 
-> Or the type of a resource "Water" to see all resources of that type.
+> Or the type of a resource, "Water", to see all resources of that type.
 
 Once you typed something in the search field, a backspace icon will appear at the right of the text field.
 
@@ -77,7 +77,7 @@ The button at the top of the drop-up toggles the selection of all the **search r
 
 If any search result is selected, the button will prompt to deselect all search results. Otherwise, it will prompt to select them all.
 
-> To empty the chart and start over, you would clear the search field to reveal all your resources, then click on *Deselect all*
+> To empty the chart and start over, you would clear the search field to reveal all your resources, then click on *Deselect all*.
 
 ### Select / Deselect one
 
@@ -86,7 +86,6 @@ To select or deselect one of the search results, you can click on it. The checkb
 ### Close
 
 To close the multi-select drop-up, you can either click anywhere else on the page, or use the *cross icon* at the top right of the drop-up.
-
 
 ## Aggregate
 
@@ -108,7 +107,7 @@ The *Show* drop-down let's you choose what kind of period you want to display at
 
 ## Offset
 
-[![Screenshot of the Offset control popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-offset.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-offset.png)
+[![Screenshot of the Offset control](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-offset.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-offset.png)
 
 By default, the last period is shown. That can be "Today", "This week", etc.
 
