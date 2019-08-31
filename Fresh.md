@@ -1,4 +1,4 @@
-The [Fresh](https://github.com/winktim/meters.ch/wiki/Fresh) page is the page a reset email redirects to.
+The [Fresh](./Fresh) page is the page a reset email redirects to.
 
 [![Screenshot of the Fresh page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/fresh.png)
 
