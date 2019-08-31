@@ -2,7 +2,7 @@ The [Objectives](./Objectives) page allows clients to view, edit, add and delete
 
 [![Screenshot of the Objectives page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives.png)
 
-> On a new account, you won't have any objectives.
+> On a new account, you won't have any objective.
 
 ## Edit objective
 
@@ -28,7 +28,7 @@ Clicking on the *New objective* button will open a popup. The popup's options ar
 
 [![Screenshot of the Objectives popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup.png)
 
-The popup can be closed by clicking on Cancel, clicking on the darkened background, or pressing the ESC key.
+The popup can be closed by clicking on *Cancel*, clicking on the darkened background, or pressing the *ESC* key.
 
 ### Resource
 
@@ -38,12 +38,12 @@ Clicking on the *Search for a resource* text field will open a drop-down. By typ
 
 To select a resource, click on it. The content of the text field will be replaced by the name of the resource.
 
-As you start typing in the text field, a backspace icon will appear on the right of the field. Click it to empty the text field.
+Once you typed something, a backspace icon will appear at the right of the text field. If you click that icon, the text field will be emptied.
 
 
 [![Screenshot of the search control](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup-search.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/objectives-popup-search.png)
 
-> A resource is required to create an objective. The *Confirm* button will be grayed out until you choose a resource
+> A resource is required to create an objective. The *Confirm* button will be grayed out until you choose a resource.
 
 ### Objective type
 
@@ -64,4 +64,4 @@ You can set the value by entering the text field before the unit. This value is 
 
 > The Meters platform can only help you keep track of your consumption, not directly decrease it, obviously.
 > 
-> If you believe we could help you further by adding certain features, don't hesitate to get in touch at support@naito.one
+> If you believe we could help you further by adding certain features, don't hesitate to get in touch at support@naito.one.
