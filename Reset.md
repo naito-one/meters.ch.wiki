@@ -1,4 +1,4 @@
-The [Reset](https://github.com/winktim/meters.ch/wiki/Reset) page allows clients to reset their forgotten password.
+The [Reset](./Reset) page allows clients to reset their forgotten password.
 
 [![Screenshot of the Reset page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/reset.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/reset.png)
 
