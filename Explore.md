@@ -1,4 +1,4 @@
-The [Explore](https://github.com/winktim/meters.ch/wiki/Explore) page allows clients to view, download and bookmark their data.
+The [Explore](../Explore) page allows clients to view, download and bookmark their data.
 
 [![Screenshot of the Explore page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore.png)
 
@@ -35,7 +35,7 @@ By clicking on the blue bookmark icon no the right, you can open the *Bookmark* 
 
 [![Screenshot of the Bookmark popup](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)
 
-Adding a bookmark will add the currently configured chart to the Dashboard, visible on the [Index](https://github.com/winktim/meters.ch/wiki/Index).
+Adding a bookmark will add the currently configured chart to the Dashboard, visible on the [Index](../Index).
 
 You can give the chart a custom name if you want. The default name includes the description of the first resource and the period chosen.
 
