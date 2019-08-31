@@ -61,9 +61,7 @@ By typing in the text field, you can search for resources.
 > 
 > Or the type of a resource, "Water", to see all resources of that type.
 
-Once you typed something in the search field, a backspace icon will appear at the right of the text field.
-
-If you click that icon, the search field will be emptied.
+Once you typed something, a backspace icon will appear at the right of the text field. If you click that icon, the text field will be emptied.
 
 > Please note that on mobile, clicking on the text field will open your keyboard.
 > 
