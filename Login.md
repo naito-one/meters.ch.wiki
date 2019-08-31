@@ -1,6 +1,6 @@
 The [Login](https://github.com/winktim/meters.ch/wiki/Login) page allows clients to connect to the web app.
 
-[![Alt attribute text Here](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)
+[![Screenshot of the Login page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/login.png)
 
 ## Stay logged in
 
