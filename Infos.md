@@ -1,4 +1,4 @@
-The [Infos](https://github.com/winktim/meters.ch/wiki/Infos) page allows clients to view their personal information, update their preferences, contact the support and logout.
+The [Infos](./Infos) page allows clients to view their personal information, update their preferences, contact the support and logout.
 
 [![Screenshot of the Infos page](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/infos.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/infos.png)
 
@@ -24,6 +24,6 @@ Don't hesitate to get in touch if you have any questions or comments about the w
 
 ## Logout
 
-Once you click on the *Logout* button, you will be redirected to the [Login](https://github.com/winktim/meters.ch/wiki/Login) page, and any saved token will be forgotten.
+Once you click on the *Logout* button, you will be redirected to the [Login](./Login) page, and any saved token will be forgotten.
 
 **You should always use the *Logout* button after opening a session on an untrustworthy device, such as a public computer, to prevent unauthorized people from accessing your data.**
