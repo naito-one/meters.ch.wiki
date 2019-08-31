@@ -7,7 +7,7 @@
 
 [Reset](https://github.com/winktim/meters.ch/wiki/Reset)
 
-[Verify](https://github.com/winktim/meters.ch/wiki/Verify)
+[Fresh](https://github.com/winktim/meters.ch/wiki/Fresh)
 
 [Index](https://github.com/winktim/meters.ch/wiki/Index)
 
@@ -28,7 +28,7 @@
 
 [Réinitialisation](https://github.com/winktim/meters.ch/wiki/Reset-fr)
 
-[Vérification](https://github.com/winktim/meters.ch/wiki/Verify-fr)
+[Vérification](https://github.com/winktim/meters.ch/wiki/Fresh-fr)
 
 [Index](https://github.com/winktim/meters.ch/wiki/Index-fr)
 
