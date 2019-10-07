@@ -6,7 +6,7 @@ La page [Explorer](./Explore-fr) permet aux clients de visionner, télécharger 
 
 ## Graphique
 
-Sur ordinateur, vous pouvez survoler le graphique afin d'afficher des détails quant aux connées.
+Sur ordinateur, vous pouvez survoler le graphique afin d'afficher des détails quant aux données.
 
 Sur mobile, vous pouvez toucher et garder appuyé pour révéler la même info-bulle.
 
