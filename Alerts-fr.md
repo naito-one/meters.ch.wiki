@@ -55,7 +55,7 @@ Ces valeurs sont inclusives. Si vous définissez le minimum à 14°C, 14°C sera
 
 La tolérance défini pendant combien de temps la sonde doit relever des valeurs hors de l'étendue donnée avant qu'une alerte ne soit envoyée.
 
-Ceci est utile dans le cas où vous ne considérez la température qu'un problème à la longue.
+Ceci est utile dans le cas où vous ne considérez la température qu'un problème sur une longue durée, ou si elle fluctue beaucoup.
 
 La tolérance peut être soit :
 
