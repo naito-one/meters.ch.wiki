@@ -31,7 +31,7 @@ Cette popup peut être fermée en cliquant sur *Annuler*, en cliquant sur l'arri
 
 ## Signet
 
-En cliquant sur l'icône de signet à droite de l'écran, vous pouvez ouvrir la popup *Signet*.
+En cliquant sur l'icône de signet bleue à droite de l'écran, vous pouvez ouvrir la popup *Signet*.
 
 [![Capture de la popup Signet](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)](https://raw.githubusercontent.com/winktim/meters.ch/master/wiki/en/explore-bookmark.png)
 
