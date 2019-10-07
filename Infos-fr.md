@@ -24,6 +24,6 @@ N'hésitez pas à prendre contact si vous avez des questions ou commentaires à 
 
 ## Se déconnecter
 
-Lorsque vous cliquez sur *Se déconnecter*, vous êtes redirigé vers la page [Connexion[(./Login-fr), et le potentiel token sauvegardé est oublié.
+Lorsque vous cliquez sur *Se déconnecter*, vous êtes redirigé vers la page [Connexion](./Login-fr), et le potentiel token sauvegardé est oublié.
 
 **Vous devriez toujours utiliser le bouton *Se déconnecter* après avoir ouvert une session sur un périphérique non digne de confiance, comme un ordinateur publique, afin de prévenir l'accès à vos données par des personnes non autorisées.**
