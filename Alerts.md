@@ -55,7 +55,7 @@ Theses values are inclusive. If you set the minimum to 14°C, then 14°C is cons
 
 The tolerance defined for how long the sensor should read values outside the given expected range before the alert is sent.
 
-This is useful if you only consider the temperatures to be a problem for an extended period of time.
+This is useful if you only consider the temperatures to be a problem for an extended period of time, or if it fluctuates.
 
 The tolerance can either be:
 
