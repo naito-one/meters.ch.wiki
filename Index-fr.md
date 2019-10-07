@@ -34,7 +34,7 @@ En cliquant sur *Modifier le tableau de bord*, vous entrez en mode d'édition.
 En mode d’édition, vous pouvez :
 - Ré-ordonner vos graphiques en utilisant les flèches gauche & droite (haut & bas sur mobile).
 - Supprimer un graphique en cliquant sur son icône de poubelle.
-- Changer le nom d'un graphique en entrant le champ texte contenant le nom actuel du graphique.
+- Changer le nom d'un graphique en entrant dans le champ texte contenant le nom actuel du graphique.
 
 Toutes ces actions peuvent être annulées en utilisant le bouton *Annuler la dernière action*.
 
