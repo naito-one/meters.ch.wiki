@@ -74,6 +74,6 @@ Once you received an alert, the Meters platform will not give you any other aler
 
 Only if the temperature goes back to normal, then goes outside the given range again will you receive a new alert.
 
-> If you receive an alert, you should check the sensor's readings, as the temperature might have gotten even higher after the alert was triggered.
+> If you receive an alert, you should check the sensor's readings, as the temperature might have gotten even worse after the alert was triggered.
 
 > This feature should not be used for mission-critical applications.
