@@ -64,4 +64,4 @@ Vous pouvez définir la valeur en entrant dans le champ texte qui précède l'un
 
 > La plateforme Meters ne peut que vous aider à suivre votre consommation, pas directement la diminuer, évidemment.
 > 
-> Si vous pensez que nous pourrions encore mieux vous aider en ajourant certaines fonctionnalités, n'hésitez pas à prendre contact à support@naito.one.
+> Si vous pensez que nous pourrions encore mieux vous aider en ajoutant certaines fonctionnalités, n'hésitez pas à prendre contact à support@naito.one.
