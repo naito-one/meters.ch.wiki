@@ -74,6 +74,6 @@ Lorsque vous recevez une alerte, la plateforme Meters ne vous en enverra plus d'
 
 Vous recevrez une nouvelle alerte seulement si la température redevient normale, puis sort à nouveau de la plage définie,
 
-> Lorsque vous recevez une alerte, vous devriez vérifier les relevés de la sonde, car la température pourrait avoir encore augmenté depuis que l'alerte a été émise.
+> Lorsque vous recevez une alerte, vous devriez vérifier les relevés de la sonde, car la température pourrait s'être encore empirée depuis que l'alerte a été émise.
 
 > Cette fonctionnalité ne devrait pas être utilisé pour des applications critiques.
