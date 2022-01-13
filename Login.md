@@ -8,10 +8,6 @@ By using the *Stay logged in* checkbox, your browser will remember your last tok
 
 As long as that token is still valid, the next time you visit the web app, you won't need to login.
 
-> Note that you can only be connected to the web app on one device at a time.
-> 
-> If for example you plan on using the web app on both your computer and smartphone, we recommend you save your password into your web browsers for faster login.
-
 ## Forgotten password
 
 If you forgot your password, the [Login](./Login) page allows you to visit the [Reset](./Reset) page by clicking on the *Forgotten password* link.
